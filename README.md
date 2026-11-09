@@ -1,4 +1,5 @@
 # contrast-doctor
+**Live tool:** https://aamirtechs.github.io/contrast-doctor/ (runs in your browser, no install)
 
 [![GitHub stars](https://img.shields.io/github/stars/aamirtechs/contrast-doctor?style=social)](https://github.com/aamirtechs/contrast-doctor/stargazers) [![GitHub forks](https://img.shields.io/github/forks/aamirtechs/contrast-doctor?style=social)](https://github.com/aamirtechs/contrast-doctor/network/members) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/aamirtechs/contrast-doctor/blob/main/LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/aamirtechs/contrast-doctor/issues)
 
